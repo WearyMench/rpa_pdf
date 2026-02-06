@@ -1,4 +1,4 @@
-# Tarea 5 – RPA en Grupo (Buscadores → PDFs)
+# RPA (Buscadores → PDFs)
 
 Este proyecto automatiza la búsqueda de **PDFs** sobre un tema en **4 buscadores** y descarga los primeros resultados.
 
